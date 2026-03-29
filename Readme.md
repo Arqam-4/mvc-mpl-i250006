@@ -3,9 +3,9 @@ Here is the README.md content:
 ---
 
 ```markdown
-# MVC-MLP-25I0006
+ MVC-MLP-25I0006
 
-## Multilayer Perceptron — From Scratch Implementation
+ Multilayer Perceptron — From Scratch Implementation
 
 **Student:** Muhammad Arqam Ghayour
 **Roll No:** 25I-0006
@@ -15,7 +15,7 @@ Here is the README.md content:
 
 ---
 
-## Project Overview
+ Project Overview
 
 This repository contains the complete implementation of a Multilayer Perceptron (MLP)
 built entirely from scratch using NumPy, without any deep learning framework.
@@ -26,7 +26,7 @@ manually by hand before being translated into Python code.
 
 ---
 
-## Model Architecture
+ Model Architecture
 
 | Layer   | Type       | Neurons | Activation |
 |---------|------------|---------|------------|
@@ -37,7 +37,7 @@ manually by hand before being translated into Python code.
 
 ---
 
-## Dataset
+ Dataset
 
 **MNIST** — 70,000 grayscale images of handwritten digits (0–9), each of size 28×28 pixels.
 - Training set: 60,000 images
@@ -47,7 +47,7 @@ manually by hand before being translated into Python code.
 
 ---
 
-## Training Configuration
+ Training Configuration
 
 | Hyperparameter        | Value       |
 |-----------------------|-------------|
@@ -60,7 +60,7 @@ manually by hand before being translated into Python code.
 
 ---
 
-## Results
+ Results
 
 | Metric         | Value   |
 |----------------|---------|
@@ -69,7 +69,7 @@ manually by hand before being translated into Python code.
 
 ---
 
-## Repository Structure
+ Repository Structure
 
 ```
 mvc-mlp-25I0006/
@@ -88,7 +88,7 @@ mvc-mlp-25I0006/
 
 ---
 
-## How to Run
+ How to Run
 
 1. Clone the repository
 2. Ensure the following packages are installed:
@@ -101,7 +101,7 @@ mvc-mlp-25I0006/
 
 ---
 
-## Implementation Details
+ Implementation Details
 
 The notebook implements five core functions using NumPy only:
 
