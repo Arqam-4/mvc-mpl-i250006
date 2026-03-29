@@ -7,11 +7,11 @@ Here is the README.md content:
 
  Multilayer Perceptron — From Scratch Implementation
 
-**Student:** Muhammad Arqam Ghayour
-**Roll No:** 25I-0006
-**Section:** AI-C
-**Course:** Artificial Neural Networks
-**Institution:** National University of Computer and Emerging Sciences (FAST-NUCES)
+Student: Muhammad Arqam Ghayour
+Roll No: 25I-0006
+Section: AI-C
+Course: Artificial Neural Networks
+Institution: National University of Computer and Emerging Sciences (FAST-NUCES)
 
 ---
 
@@ -39,7 +39,7 @@ manually by hand before being translated into Python code.
 
  Dataset
 
-**MNIST** — 70,000 grayscale images of handwritten digits (0–9), each of size 28×28 pixels.
+MNISt — 70,000 grayscale images of handwritten digits (0–9), each of size 28×28 pixels.
 - Training set: 60,000 images
 - Test set: 10,000 images
 - Pixel values normalised from [0, 255] to [0, 1]
